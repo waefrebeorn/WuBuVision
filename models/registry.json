@@ -1,0 +1,9 @@
+{
+  "models": [
+    {"name":"moondream3","type":"vision-encoder","weights":"moondream3_vision_weights.bin","index":"moondream3_vision_index.json","source":"HF moondream/moondream3-preview","status":"needs-weights-dump"},
+    {"name":"sface","type":"face-recognition","weights":"sface.onnx","status":"needs-onnx"},
+    {"name":"yunet","type":"face-detection","weights":"yunet.onnx","status":"needs-onnx"},
+    {"name":"moondream2","type":"vision-encoder","weights":"moondream2_vision.bin","status":"placeholder-add"},
+    {"name":"qwen2.5-vl-3b","type":"vision-language","weights":"qwen2.5-vl-3b.gguf","status":"placeholder-add"}
+  ]
+}
