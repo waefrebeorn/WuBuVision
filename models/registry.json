@@ -1,9 +1,106 @@
 {
   "models": [
-    {"name":"moondream3","type":"vision-encoder","weights":"moondream3_vision_weights.bin","index":"moondream3_vision_index.json","source":"HF moondream/moondream3-preview","status":"needs-weights-dump"},
-    {"name":"sface","type":"face-recognition","weights":"sface.onnx","status":"needs-onnx"},
-    {"name":"yunet","type":"face-detection","weights":"yunet.onnx","status":"needs-onnx"},
-    {"name":"moondream2","type":"vision-encoder","weights":"moondream2_vision.bin","status":"placeholder-add"},
-    {"name":"qwen2.5-vl-3b","type":"vision-language","weights":"qwen2.5-vl-3b.gguf","status":"placeholder-add"}
+    {
+      "name": "moondream3",
+      "type": "vision-encoder",
+      "weights": "moondream3_vision_weights.bin",
+      "status": "needs-weights-dump"
+    },
+    {
+      "name": "sface",
+      "type": "face-recognition",
+      "weights": "sface.onnx",
+      "status": "needs-onnx"
+    },
+    {
+      "name": "yunet",
+      "type": "face-detection",
+      "weights": "yunet.onnx",
+      "status": "needs-onnx"
+    },
+    {
+      "name": "CleveJr",
+      "type": "face-embedding",
+      "weights": "ClevelandJR.pth",
+      "index": "added_IVF223_Flat_nprobe_1_ClevelandJR_v2.index",
+      "source": "HF WaefreBeorn/CleveJr",
+      "status": "needs-pytorch"
+    },
+    {
+      "name": "CleveRallo",
+      "type": "face-embedding",
+      "weights": "rollo.pth",
+      "index": "added_IVF199_Flat_nprobe_1_rollo_v2.index",
+      "source": "HF WaefreBeorn/CleveRallo",
+      "status": "needs-pytorch"
+    },
+    {
+      "name": "AVGN_James_Rolfe",
+      "type": "voice",
+      "weights": "avgn_rolfe.zip",
+      "source": "HF WaefreBeorn/AVGN_James_Rolfe",
+      "status": "needs-runtime"
+    },
+    {
+      "name": "KAN-Stem",
+      "type": "audio-stem",
+      "weights": "model.ckpt",
+      "source": "HF WaefreBeorn/KAN-Stem",
+      "status": "needs-runtime"
+    },
+    {
+      "name": "L32_1B_ONNX",
+      "type": "vision-language",
+      "weights": "(coming soon)",
+      "source": "HF WaefreBeorn/L32_1B_ONNX",
+      "status": "coming-soon"
+    },
+    {
+      "name": "WuBu-35M",
+      "type": "vision-language",
+      "weights": "(coming soon)",
+      "source": "HF WaefreBeorn/WuBu-35M",
+      "status": "coming-soon"
+    },
+    {
+      "name": "moondream2",
+      "type": "vision-encoder",
+      "weights": "moondream2_vision.bin",
+      "status": "placeholder-add"
+    },
+    {
+      "name": "qwen2.5-vl-3b",
+      "type": "vision-language",
+      "weights": "qwen2.5-vl-3b.gguf",
+      "status": "placeholder-add"
+    },
+    {
+      "name": "moondream",
+      "type": "vision-encoder",
+      "weights": "moondream-2b-q4.gguf",
+      "source": "HF moondream/moondream2 (Ollama/llama.cpp)",
+      "status": "needs-ollama"
+    },
+    {
+      "name": "smolvlm-256m",
+      "type": "vision-encoder",
+      "weights": "smolvlm256m.gguf",
+      "source": "HF HuggingFaceTB/SmolVLM-256M-Instruct",
+      "status": "needs-ollama"
+    },
+    {
+      "name": "minicpm-v",
+      "type": "vision-encoder",
+      "weights": "minicpm-v.gguf",
+      "source": "HF openbmb/MiniCPM-V",
+      "status": "needs-ollama"
+    },
+    {
+      "name": "qwen3-vl-2b",
+      "type": "vision-language",
+      "weights": "qwen3-vl-2b.gguf",
+      "source": "HF Qwen/Qwen3-VL-2B-Instruct",
+      "status": "needs-ollama"
+    }
   ]
 }
