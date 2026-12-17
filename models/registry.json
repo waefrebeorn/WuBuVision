@@ -19,50 +19,6 @@
       "status": "needs-onnx"
     },
     {
-      "name": "CleveJr",
-      "type": "face-embedding",
-      "weights": "ClevelandJR.pth",
-      "index": "added_IVF223_Flat_nprobe_1_ClevelandJR_v2.index",
-      "source": "HF WaefreBeorn/CleveJr",
-      "status": "needs-pytorch"
-    },
-    {
-      "name": "CleveRallo",
-      "type": "face-embedding",
-      "weights": "rollo.pth",
-      "index": "added_IVF199_Flat_nprobe_1_rollo_v2.index",
-      "source": "HF WaefreBeorn/CleveRallo",
-      "status": "needs-pytorch"
-    },
-    {
-      "name": "AVGN_James_Rolfe",
-      "type": "voice",
-      "weights": "avgn_rolfe.zip",
-      "source": "HF WaefreBeorn/AVGN_James_Rolfe",
-      "status": "needs-runtime"
-    },
-    {
-      "name": "KAN-Stem",
-      "type": "audio-stem",
-      "weights": "model.ckpt",
-      "source": "HF WaefreBeorn/KAN-Stem",
-      "status": "needs-runtime"
-    },
-    {
-      "name": "L32_1B_ONNX",
-      "type": "vision-language",
-      "weights": "(coming soon)",
-      "source": "HF WaefreBeorn/L32_1B_ONNX",
-      "status": "coming-soon"
-    },
-    {
-      "name": "WuBu-35M",
-      "type": "vision-language",
-      "weights": "(coming soon)",
-      "source": "HF WaefreBeorn/WuBu-35M",
-      "status": "coming-soon"
-    },
-    {
       "name": "moondream2",
       "type": "vision-encoder",
       "weights": "moondream2_vision.bin",
