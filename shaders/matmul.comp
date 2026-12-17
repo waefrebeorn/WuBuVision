@@ -1,0 +1,14 @@
+#version 450
+layout(local_size_x = 16, local_size_y = 16) in;
+layout(set=0, binding=0) buffer A { float a[]; };
+layout(set=0, binding=1) buffer B { float b[]; };
+layout(set=0, binding=2) buffer C { float c[]; };
+layout(push_constant, std430) uniform Push { uint M, N, K; } pc;
+void main() {
+  uint row = gl_GlobalInvocationID.y;
+  uint col = gl_GlobalInvocationID.x;
+  if (row >= pc.M || col >= pc.N) return;
+  float acc = 0.0;
+  for (uint k = 0; k < pc.K; k++) acc += a[row * pc.K + k] * b[k * pc.N + col];
+  c[row * pc.N + col] = acc;
+}
