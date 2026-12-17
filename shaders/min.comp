@@ -1,0 +1,4 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0, binding=0) buffer C { float c[]; };
+void main(){ c[gl_GlobalInvocationID.x] = 1.0; }
