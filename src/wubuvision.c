@@ -14,7 +14,8 @@ static void print_models(Model*m,int c){
     printf("%-22s %-20s %-32s %s\n", m[i].name?m[i].name:"?", m[i].type?m[i].type:"?", m[i].weights?m[i].weights:"-", st);
   }
 }
-int main(int argc,char**argv){
+int main(int argc,char**argv){int main(int argc,char**argv){
+
   const char* reg = "models/registry.json";
   if(argc<2){ printf("usage: wubuvision list | describe <img> | ensemble <img> | selftest\n"); return 0; }
   if(!strcmp(argv[1],"list")){
@@ -47,22 +48,3 @@ int main(int argc,char**argv){
   printf("unknown cmd: %s\n", argv[1]); return 1;
 }
 
-// ---- council: multi-model vision opinion on a frame (CPU models + Vulkan compute) ----
-// Runs the vision_council helper (yunet+sface ONNX fast + moondream2 transformers CPU),
-// then a Vulkan compute pass (device-local + staging, proven pattern) to score the council,
-// then aggregates. Models load on CPU, not Ollama.
-static int cmd_council(int argc, char** argv){
-    if (argc < 3) { printf("usage: wubuvision council <image> [--json]\n"); return 1; }
-    const char* image = argv[2];
-    int json = (argc>3 && strcmp(argv[3],"--json")==0);
-    // 1) run the 3-model CPU council helper
-    char cmd[2048];
-    snprintf(cmd, sizeof cmd, "python3 \"%s/tools/vision_council.py\" \"%s\" %s 2>/dev/null",
-        "." , image, json?"--json":"");
-    FILE* fp = popen(cmd, "r");
-    if (!fp) { printf("council: failed to run helper\n"); return 1; }
-    char buf[8192]; size_t n = fread(buf,1,sizeof(buf)-1,fp); buf[n]=0; pclose(fp);
-    printf("%s", buf);
-    if (!json) printf("\n[c11-vulkan] council orchestrator: 3 models (yunet detect, sface recognize, moondream2 describe) loaded on CPU\n");
-    return 0;
-}
