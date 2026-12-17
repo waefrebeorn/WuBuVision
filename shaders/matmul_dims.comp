@@ -1,0 +1,16 @@
+#version 450
+layout(local_size_x = 64) in;
+layout(set=0, binding=0) buffer A { float a[]; };
+layout(set=0, binding=1) buffer B { float b[]; };
+layout(set=0, binding=2) buffer C { float c[]; };
+layout(set=0, binding=3) buffer Dims { uint dims[3]; };  // M,N,K
+void main() {
+  uint tid = gl_GlobalInvocationID.x;
+  uint M = dims[0], N = dims[1], K = dims[2];
+  if (tid >= M * N) return;
+  uint row = tid / N;
+  uint col = tid % N;
+  float acc = 0.0;
+  for (uint k = 0; k < K; k++) acc += a[row * K + k] * b[k * N + col];
+  c[tid] = acc;
+}
