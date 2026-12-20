@@ -1,0 +1,10 @@
+#version 450
+layout(local_size_x = 16, local_size_y = 16) in;
+layout(set=0, binding=0) buffer A { float a[]; };
+layout(set=0, binding=1) buffer B { float b[]; };
+layout(set=0, binding=2) buffer C { float c[]; };
+layout(push_constant, std430) uniform Push { uint M, N, K; } pc;
+void main() {
+  uint i = gl_GlobalInvocationID.x + gl_GlobalInvocationID.y * gl_WorkGroupSize.x * gl_WorkGroupSize.y;
+  if (i < pc.M * pc.N) c[i] = 1.0;
+}
