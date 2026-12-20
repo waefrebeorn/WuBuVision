@@ -1,0 +1,22 @@
+no nn.Embedding -> tied to lm_head
+bos_id 0
+LLM2 ref (1, 734, 51200) norm 1450040576.0
+C:\Users\eman5\wubu\repos\WuBuVision\cache_scratch\moon_export_llm2.py:71: UserWarning: # 'dynamic_axes' is not recommended when dynamo=True, and may lead to 'torch._dynamo.exc.UserError: Constraints violated.' Supply the 'dynamic_shapes' argument instead if export is unsuccessful.
+  torch.onnx.export(w, (ids, vis), path, input_names=['input_ids','vision_embeds'],
+W1217 10:39:14.813000 7872 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::nms
+W1217 10:39:14.814000 7872 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::roi_align
+W1217 10:39:14.815000 7872 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::roi_pool
+W1217 10:39:14.815000 7872 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::deform_conv2d
+[torch.onnx] Obtain model graph for `LLMWrap([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `LLMWrap([...]` with `torch.export.export(..., strict=False)`... [OK]
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... [OK]
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... [OK]
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... [OK]
+EXPORT DONE
+ORT in: [('input_ids', [1, 'T']), ('vision_embeds', [1, 729, 2048])]
+ORT shape (1, 734, 51200) norm 1450040741.4911366
+MATCH: True
+EXIT=0

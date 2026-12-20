@@ -1,0 +1,18 @@
+tiling (2, 4) target (644, 1176)
+ref (729, 2048) norm 2292110.0
+W1217 11:19:51.472000 11128 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::nms
+W1217 11:19:51.473000 11128 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::roi_align
+W1217 11:19:51.474000 11128 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::roi_pool
+W1217 11:19:51.474000 11128 torch\onnx\_internal\exporter\_registration.py:107] torchvision is not installed. Skipping torchvision::deform_conv2d
+[torch.onnx] Obtain model graph for `VWrap([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `VWrap([...]` with `torch.export.export(..., strict=False)`... [OK]
+[torch.onnx] Run decompositions...
+[torch.onnx] Run decompositions... [OK]
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... [OK]
+[torch.onnx] Optimize the ONNX graph...
+[torch.onnx] Optimize the ONNX graph... [OK]
+EXPORT DONE
+ORT shape (729, 2048) norm 2292105.141749821
+MATCH: True
+EXIT=0

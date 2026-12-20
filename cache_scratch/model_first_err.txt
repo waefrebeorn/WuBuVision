@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<string>", line 15, in <module>
+    out = m.generate(img, 'Describe this image', tok, max_new_tokens=6)
+  File "C:\Users\eman5\.cache\huggingface\modules\transformers_modules\vikhyatk\moondream2\5d6c926f44e26b07957b0dd315bbedcb4c17a5fe\hf_moondream.py", line 162, in generate
+    answer = "".join(list(generator()))
+                     ~~~~^^^^^^^^^^^^^
+  File "C:\Users\eman5\.cache\huggingface\modules\transformers_modules\vikhyatk\moondream2\5d6c926f44e26b07957b0dd315bbedcb4c17a5fe\hf_moondream.py", line 156, in generator
+    image_embeds.kv_cache,
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EncodedImage' object has no attribute 'kv_cache'

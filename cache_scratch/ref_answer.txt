@@ -1,0 +1,2 @@
+REFERENCE_ANSWER: {'answer': 'A dark-skinned man with a large afro is seated on an ornate gold throne with a red cushion. He is wearing a black hoodie and blue jeans, with a gold chain necklace. A microphone is positioned in front of him, attached to a gold stand with decorative elements. The backdrop features a wooden floor and a gold curtain, creating a luxurious and opulent atmosphere. The man is wearing brown and white sneakers.'}
+EXIT=0

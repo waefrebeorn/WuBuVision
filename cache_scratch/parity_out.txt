@@ -1,0 +1,3 @@
+[img] 864x480
+[v] loaded embeds 729x2048
+[tok] 4 tokens

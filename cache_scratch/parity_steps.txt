@@ -1,0 +1,372 @@
+2026-12-17 12:29:36.5504267 [I:onnxruntime:wubuvision, device_discovery_common.cc:34 onnxruntime::DeviceDiscovery::GetDevices::<lambda_1>::operator ()] Discovered OrtHardwareDevice {vendor_id:0x8086, device_id:0x0, vendor:Intel, type:0, metadata: [Description=Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz, ]}
+2026-12-17 12:29:36.5514431 [I:onnxruntime:wubuvision, device_discovery_common.cc:34 onnxruntime::DeviceDiscovery::GetDevices::<lambda_1>::operator ()] Discovered OrtHardwareDevice {vendor_id:0x8086, device_id:0x3ea0, vendor:Intel Corporation, type:1, metadata: [Description=Intel(R) UHD Graphics 620, Discrete=0, DxgiAdapterNumber=0, DxgiHighPerformanceIndex=0, DxgiVideoMemory=128 MB, LUID=57891, ]}
+2026-12-17 12:29:36.5525414 [I:onnxruntime:wubuvision, device_discovery_common.cc:34 onnxruntime::DeviceDiscovery::GetDevices::<lambda_1>::operator ()] Discovered OrtHardwareDevice {vendor_id:0x8086, device_id:0x3ea0, vendor:Intel Corporation, type:1, metadata: [Description=Intel(R) UHD Graphics 620, DxgiAdapterNumber=1, DxgiHighPerformanceIndex=2, DxgiVideoMemory=128 MB, LUID=258886, ]}
+2026-12-17 12:29:36.5540182 [I:onnxruntime:, inference_session.cc:778 onnxruntime::InferenceSession::TraceSessionOptions] Session Options {  execution_mode:0 execution_order:DEFAULT enable_profiling:0 optimized_model_filepath: enable_mem_pattern:1 enable_mem_reuse:1 enable_cpu_mem_arena:1 profile_file_prefix:onnxruntime_profile_ session_logid: session_log_severity_level:-1 session_log_verbosity_level:0 max_num_graph_transformation_steps:10 graph_optimization_level:4 intra_op_param:OrtThreadPoolParams { thread_pool_size: 0 auto_set_affinity: 0 allow_spinning: 1 spin_duration_us: -1 spin_backoff_max: 1 dynamic_block_base_: 0 stack_size: 0 affinity_str:  set_denormal_as_zero: 0 } inter_op_param:OrtThreadPoolParams { thread_pool_size: 0 auto_set_affinity: 0 allow_spinning: 1 spin_duration_us: -1 spin_backoff_max: 1 dynamic_block_base_: 0 stack_size: 0 affinity_str:  set_denormal_as_zero: 0 } use_per_session_threads:1 thread_pool_allow_spinning:1 use_deterministic_compute:0 ep_selection_policy:0 config_options: {  } }
+2026-12-17 12:29:36.5570545 [I:onnxruntime:, inference_session.cc:540 onnxruntime::InferenceSession::ConstructorCommon::<lambda_1>::operator ()] Flush-to-zero and denormal-as-zero are off
+2026-12-17 12:29:36.5575764 [I:onnxruntime:, inference_session.cc:548 onnxruntime::InferenceSession::ConstructorCommon] Creating and using per session threadpools since use_per_session_threads_ is true
+2026-12-17 12:29:36.5580947 [I:onnxruntime:, inference_session.cc:593 onnxruntime::InferenceSession::ConstructorCommon] Dynamic block base set to 0
+2026-12-17 12:29:36.6083071 [I:onnxruntime:, inference_session.cc:2835 onnxruntime::InferenceSession::Initialize::<lambda_2>::operator ()] Initializing session.
+2026-12-17 12:29:36.6089986 [I:onnxruntime:, inference_session.cc:2924 onnxruntime::InferenceSession::Initialize::<lambda_2>::operator ()] Adding default CPU execution provider.
+2026-12-17 12:29:36.6097496 [I:onnxruntime:wubuvision, bfc_arena.cc:28 onnxruntime::BFCArena::BFCArena] Creating BFCArena for Cpu with following configs: initial_chunk_size_bytes: 1048576 max_dead_bytes_per_chunk: 134217728 initial_growth_chunk_size_bytes: 2097152 max_power_of_two_extend_bytes: 1073741824 memory limit: 18446744073709551615 arena_extend_strategy: 0
+2026-12-17 12:29:36.6166282 [I:onnxruntime:, graph_partitioner.cc:2398 onnxruntime::GraphPartitioner::InlineFunctionsAOT] This model does not have any local functions defined. AOT Inlining is not performed
+2026-12-17 12:29:36.6195793 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer EnsureUniqueDQForNodeUnit modified: 0 with status: OK
+2026-12-17 12:29:36.6226582 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer Level1_RuleBasedTransformer modified: 0 with status: OK
+2026-12-17 12:29:36.6238786 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer DoubleQDQPairsRemover modified: 0 with status: OK
+2026-12-17 12:29:36.6250780 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ConstantSharing modified: 0 with status: OK
+2026-12-17 12:29:36.6295732 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer CommonSubexpressionElimination modified: 0 with status: OK
+2026-12-17 12:29:37.5618470 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ConstantFolding modified: 1 with status: OK
+2026-12-17 12:29:37.5808822 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'text.freqs_cis'. It is no longer used by any node.
+2026-12-17 12:29:37.5814376 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'full'. It is no longer used by any node.
+2026-12-17 12:29:37.5828965 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-17 12:29:37.5839220 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ReshapeFusion modified: 0 with status: OK
+2026-12-17 12:29:37.5843879 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer FreeDimensionOverrideTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.5852921 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SliceConcatToSpaceToDepthFusion modified: 0 with status: OK
+2026-12-17 12:29:37.5857488 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GeluFusionL1 modified: 0 with status: OK
+2026-12-17 12:29:37.5866078 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer LayerNormFusionL1 modified: 0 with status: OK
+2026-12-17 12:29:37.5874518 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQPropagationTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.5883042 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer WeightBiasQuantization modified: 0 with status: OK
+2026-12-17 12:29:37.5891651 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer EnsureUniqueDQForNodeUnit modified: 0 with status: OK
+2026-12-17 12:29:37.5900632 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer WhereDummyDq modified: 0 with status: OK
+2026-12-17 12:29:37.5938302 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer TransposeOptimizer modified: 0 with status: OK
+2026-12-17 12:29:37.5958423 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer Level1_RuleBasedTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.5967174 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer DoubleQDQPairsRemover modified: 0 with status: OK
+2026-12-17 12:29:37.5995652 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer CommonSubexpressionElimination modified: 0 with status: OK
+2026-12-17 12:29:37.6012173 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ConstantFolding modified: 0 with status: OK
+2026-12-17 12:29:37.6024097 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6034956 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ReshapeFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6039254 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer FreeDimensionOverrideTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.6048855 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SliceConcatToSpaceToDepthFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6053494 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GeluFusionL1 modified: 0 with status: OK
+2026-12-17 12:29:37.6062046 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer LayerNormFusionL1 modified: 0 with status: OK
+2026-12-17 12:29:37.6074505 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQPropagationTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.6082672 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer WeightBiasQuantization modified: 0 with status: OK
+2026-12-17 12:29:37.6092158 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer EnsureUniqueDQForNodeUnit modified: 0 with status: OK
+2026-12-17 12:29:37.6101463 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer WhereDummyDq modified: 0 with status: OK
+2026-12-17 12:29:37.6319461 [I:onnxruntime:, inference_session.cc:2029 onnxruntime::InferenceSession::TransformGraph] Running graph optimizations in loop 1 time/s (Graph Optimizations Loop Level : 1)
+2026-12-17 12:29:37.6331367 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer Level2_RuleBasedTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.6362402 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer TransposeOptimizer_CPUExecutionProvider modified: 0 with status: OK
+2026-12-17 12:29:37.6372084 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQS8ToU8Transformer modified: 0 with status: OK
+2026-12-17 12:29:37.6391006 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQSelectorActionTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.6399317 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GemmActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6410854 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulIntegerToFloatFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6419557 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer DynamicQuantizeMatMulFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6429918 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ConvActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6438834 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GeluFusionL2 modified: 0 with status: OK
+2026-12-17 12:29:37.6442924 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer LayerNormFusionL2 modified: 0 with status: OK
+2026-12-17 12:29:37.6451887 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SimplifiedLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6461141 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer AttentionFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6469300 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer EmbedLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6505883 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GatherSliceToSplitFusion modified: 1 with status: OK
+2026-12-17 12:29:37.6687264 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'val_46'. It is no longer used by any node.
+2026-12-17 12:29:37.6692342 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'val_55'. It is no longer used by any node.
+2026-12-17 12:29:37.6697023 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'val_50'. It is no longer used by any node.
+2026-12-17 12:29:37.6702100 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'val_54'. It is no longer used by any node.
+2026-12-17 12:29:37.6706512 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'val_73'. It is no longer used by any node.
+2026-12-17 12:29:37.6719707 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GatherToSliceFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6732161 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatmulTransposeFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6741886 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasGeluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6750043 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GroupQueryAttentionFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6759468 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6767512 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SkipLayerNormFusion modified: 1 with status: OK
+2026-12-17 12:29:37.6947304 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasSkipLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6960367 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer FastGeluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6973394 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QuickGeluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6984008 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SwiGluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.6993224 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasSoftmaxFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7002097 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasDropoutFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7016758 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulScaleFusion modified: 1 with status: OK
+2026-12-17 12:29:37.7212850 [I:onnxruntime:, graph.cc:5812 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer 'val_199'. It is no longer used by any node.
+2026-12-17 12:29:37.7226789 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7237072 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulNBitsFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7245210 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GroupQueryAttentionPreNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7253352 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQFinalCleanupTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7261850 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer Level2_RuleBasedTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7270578 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQS8ToU8Transformer modified: 0 with status: OK
+2026-12-17 12:29:37.7289140 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQSelectorActionTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7296932 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GemmActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7305531 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulIntegerToFloatFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7313141 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer DynamicQuantizeMatMulFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7322685 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ConvActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7330770 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GeluFusionL2 modified: 0 with status: OK
+2026-12-17 12:29:37.7335261 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer LayerNormFusionL2 modified: 0 with status: OK
+2026-12-17 12:29:37.7345838 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SimplifiedLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7359075 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer AttentionFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7367895 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer EmbedLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7378551 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GatherSliceToSplitFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7386257 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GatherToSliceFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7395395 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatmulTransposeFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7404432 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasGeluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7413433 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GroupQueryAttentionFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7425588 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulAddFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7435310 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SkipLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7444861 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasSkipLayerNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7456116 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer FastGeluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7464794 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QuickGeluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7472606 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer SwiGluFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7480017 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasSoftmaxFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7487964 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer BiasDropoutFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7499555 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulScaleFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7509728 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7521902 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MatMulNBitsFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7531628 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer GroupQueryAttentionPreNormFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7543087 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer QDQFinalCleanupTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7556763 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer NchwcTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7583630 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer NhwcTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7595824 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer ConvAddActivationFusion modified: 0 with status: OK
+2026-12-17 12:29:37.7634575 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer RemoveDuplicateCastTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7640089 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer CastFloat16Transformer modified: 0 with status: OK
+2026-12-17 12:29:37.7650132 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer FuseFp16InitializerToFp32NodeTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7656353 [I:onnxruntime:, graph_transformer.cc:15 onnxruntime::GraphTransformer::Apply] GraphTransformer MemcpyTransformer modified: 0 with status: OK
+2026-12-17 12:29:37.7869657 [I:onnxruntime:, allocation_planner.cc:2818 onnxruntime::IGraphPartitioner::CreateGraphPartitioner] Use DeviceBasedPartition as default
+2026-12-17 12:29:37.7963777 [I:onnxruntime:, session_state_utils.cc:293 onnxruntime::session_state_utils::SaveInitializedTensors] Saving initialized tensors.
+2026-12-17 12:29:37.7970673 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.7974512 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.7979056 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 1
+2026-12-17 12:29:37.7983061 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.7986871 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.7990615 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.7994746 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 24
+2026-12-17 12:29:37.7998467 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 32
+2026-12-17 12:29:37.8002260 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 32
+2026-12-17 12:29:37.8006068 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.8010193 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.8013902 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 8
+2026-12-17 12:29:37.8017693 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8021397 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8025574 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 24
+2026-12-17 12:29:37.8029311 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8033011 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8036700 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8040833 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8044522 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 4
+2026-12-17 12:29:37.8048354 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8052369 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8056300 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8060443 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8064236 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8068395 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8072119 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8075854 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8079997 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8085039 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8088780 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8092506 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8096231 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8101969 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8106038 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8109784 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8113975 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8117712 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8121449 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8125336 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8129509 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8133260 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8137525 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8142921 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8146756 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8151133 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8154892 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8159114 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8162851 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8166662 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8170403 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8174563 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8178294 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8182029 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8185828 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8190437 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8194166 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8197901 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8201623 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8205866 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8209607 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8213400 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8217367 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8221283 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8225497 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8229251 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8233481 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8237211 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8241382 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8245172 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8249330 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8253048 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8256768 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8260490 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8264733 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8268458 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8272171 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8275888 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8280515 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8284305 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8288033 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8291969 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8295917 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8299638 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8303354 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8307409 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8311317 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8315029 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8318749 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8322962 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8326693 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8330421 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8334136 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8338179 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8342147 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8346298 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8350021 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8354153 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8357863 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8361646 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8365366 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8369527 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8373232 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8376940 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8380719 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8384859 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8388570 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8392702 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8396410 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8400655 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8404366 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8408069 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8411773 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8415912 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8419679 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8423394 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16
+2026-12-17 12:29:37.8479275 [I:onnxruntime:, session_state_utils.cc:650 onnxruntime::session_state_utils::SaveInitializedTensors] Done saving initialized tensors
+2026-12-17 12:29:37.8503258 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:37.9037049 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:37.9221203 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:37.9928486 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.0631774 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:38.1159991 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:38.1339363 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.2082123 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.2800441 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:38.3355237 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:38.3540397 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.4268739 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.4982082 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:38.5525161 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:38.5702717 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.6414315 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.7117760 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:38.7662724 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:38.7845334 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.8561694 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:38.9304143 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:38.9853320 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:39.0035668 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.0758661 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.1461541 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:39.2014750 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:39.2212839 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.2942176 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.3658790 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:39.4199046 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:39.4380693 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.5092935 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.5787544 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:39.6318853 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:39.6494478 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.7225946 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.7946179 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:39.8493360 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:39.8677048 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:39.9407529 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.0125672 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:40.0669401 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:40.0856396 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.1609218 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.2314526 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:40.2890569 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:40.3076839 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.3798527 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.4520568 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:40.5074670 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:40.5256202 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.5971152 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.6686536 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:40.7230114 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:40.7414013 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.8152170 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:40.8860649 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:40.9409483 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:40.9592492 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.0311783 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.1025747 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:41.1562694 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:41.1746638 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.2470856 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.3209279 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:41.3766296 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:41.3948078 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.4666221 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.5381075 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:41.5920430 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:41.6107505 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.6818444 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.7568003 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:41.8140556 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:41.8325207 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.9037537 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:41.9742480 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:42.0284630 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:42.0465070 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.1187386 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.1897612 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:42.2438825 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:42.2620079 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.3331901 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.4110398 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:42.4650953 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:42.4835483 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.5558863 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.6277814 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:42.6816368 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:42.6995829 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.7722395 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.8466404 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 50331648
+2026-12-17 12:29:42.8992679 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 16777216
+2026-12-17 12:29:42.9172861 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:42.9885788 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 67108864
+2026-12-17 12:29:43.0612585 [I:onnxruntime:wubuvision, bfc_arena.cc:281 onnxruntime::BFCArena::Reserve] Reserving memory in BFCArena for Cpu size: 419430400
+2026-12-17 12:29:43.3946970 [I:onnxruntime:, inference_session.cc:3424 onnxruntime::InferenceSession::Initialize::<lambda_2>::operator ()] Session successfully initialized.
+2026-12-17 12:29:43.4760138 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:7 (requested) num_bytes: 32768 (actual) rounded_bytes:32768
+2026-12-17 12:29:43.4765744 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 1048576 bytes.
+2026-12-17 12:29:43.4769919 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5252318933
+2026-12-17 12:29:43.4773339 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021CC3AE8080 to 0000021CC3BE8080
+2026-12-17 12:29:43.4778466 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:14 (requested) num_bytes: 6012928 (actual) rounded_bytes:6012928
+2026-12-17 12:29:43.4784486 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 8388608 bytes.
+2026-12-17 12:29:43.4787991 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5260707541
+2026-12-17 12:29:43.4791518 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021CC3BF6080 to 0000021CC43F6080
+2026-12-17 12:29:43.4804092 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:14 (requested) num_bytes: 6012928 (actual) rounded_bytes:6012928
+2026-12-17 12:29:43.4810852 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 8388608 bytes.
+2026-12-17 12:29:43.4814887 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5269096149
+2026-12-17 12:29:43.4818565 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021CC4402080 to 0000021CC4C02080
+2026-12-17 12:29:43.4835034 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:16 (requested) num_bytes: 18038784 (actual) rounded_bytes:18038784
+2026-12-17 12:29:43.4842050 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 33554432 bytes.
+2026-12-17 12:29:43.4846459 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5302650581
+2026-12-17 12:29:43.4850328 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021CC4C10080 to 0000021CC6C10080
+2026-12-17 12:29:43.5551965 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:16 (requested) num_bytes: 18038784 (actual) rounded_bytes:18038784
+2026-12-17 12:29:43.5559349 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 33554432 bytes.
+2026-12-17 12:29:43.5563694 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5336205013
+2026-12-17 12:29:43.5567715 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021CC6D39080 to 0000021CC8D39080
+2026-12-17 12:29:43.5597399 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:14 (requested) num_bytes: 6012928 (actual) rounded_bytes:6012928
+2026-12-17 12:29:43.5603727 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 67108864 bytes.
+2026-12-17 12:29:43.5607656 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5403313877
+2026-12-17 12:29:43.5611327 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021CC8E5F080 to 0000021CCCE5F080
+2026-12-17 12:29:43.5741916 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:18 (requested) num_bytes: 68960768 (actual) rounded_bytes:68960768
+2026-12-17 12:29:43.5749247 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 134217728 bytes.
+2026-12-17 12:29:43.5753274 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5537531605
+2026-12-17 12:29:43.5757262 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021DFC5BB080 to 0000021E045BB080
+2026-12-17 12:29:43.5892621 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:18 (requested) num_bytes: 68960768 (actual) rounded_bytes:68960768
+2026-12-17 12:29:43.5899441 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 268435456 bytes.
+2026-12-17 12:29:43.5903426 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 5805967061
+2026-12-17 12:29:43.5907415 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021E045C2080 to 0000021E145C2080
+2026-12-17 12:29:44.1299584 [I:onnxruntime:wubuvision, bfc_arena.cc:335 onnxruntime::BFCArena::AllocateRawInternal] Extending BFCArena for Cpu. bin_num:18 (requested) num_bytes: 68960768 (actual) rounded_bytes:68960768
+2026-12-17 12:29:44.1306691 [I:onnxruntime:wubuvision, bfc_arena.cc:205 onnxruntime::BFCArena::Extend] Extended allocation by 536870912 bytes.
+2026-12-17 12:29:44.1310564 [I:onnxruntime:wubuvision, bfc_arena.cc:208 onnxruntime::BFCArena::Extend] Total allocated bytes: 6342837973
+2026-12-17 12:29:44.1314218 [I:onnxruntime:wubuvision, bfc_arena.cc:211 onnxruntime::BFCArena::Extend] Allocated memory at 0000021E145DC080 to 0000021E345DC080
